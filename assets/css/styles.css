@@ -1039,6 +1039,10 @@ a {
   object-position: center 45%;
 }
 
+.detail-gallery-pair img[src*="car-fleet"] {
+  object-position: center 38%;
+}
+
 .service-card:hover .service-img-wrap img {
   transform: scale(1.06);
 }
