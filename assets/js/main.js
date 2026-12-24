@@ -616,7 +616,6 @@
     const DURATION = 4200;
     let current = 0;
     let timer = null;
-    let paused = false;
 
     const HERO_COPY = {
       "industrial-shifting": {
@@ -714,7 +713,7 @@
     function startAuto() {
       clearInterval(timer);
       timer = setInterval(() => {
-        if (!paused) goTo(current + 1);
+        goTo(current + 1);
       }, DURATION);
       restartProgress();
     }
@@ -734,17 +733,7 @@
       });
     });
 
-    // Pause cleanly on hover
-    slider.addEventListener("mouseenter", () => {
-      paused = true;
-      slider.classList.add("paused");
-    });
-    slider.addEventListener("mouseleave", () => {
-      paused = false;
-      slider.classList.remove("paused");
-    });
-
-    // Touch swipe on mobile
+    // Touch swipe on mobile (auto-slide keeps running even on hover)
     let touchStartX = 0;
     slider.addEventListener("touchstart", (e) => {
       touchStartX = e.changedTouches[0].screenX;

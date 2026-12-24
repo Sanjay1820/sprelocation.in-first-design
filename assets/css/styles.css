@@ -3751,10 +3751,6 @@ textarea.form-control {
   animation: heroProgressFill 4.2s linear forwards;
 }
 
-.hero-full-slider.paused .hero-slider-progress span.running {
-  animation-play-state: paused;
-}
-
 @media (max-width: 1024px) {
   .hero-full-logo-crest {
     display: none;
