@@ -332,12 +332,19 @@
       }
     }
 
-    // Update details card
-    document.getElementById("routeCityName").textContent = city.name;
-    document.getElementById("routeCityDesc").textContent = city.desc;
+    // Update details card with smooth bottom-to-top text rise
+    const cityNameEl = document.getElementById("routeCityName");
+    const cityDescEl = document.getElementById("routeCityDesc");
+    cityNameEl.textContent = city.name;
+    cityDescEl.textContent = city.desc;
     document.getElementById("routeDist").textContent = city.distance;
     document.getElementById("routeTime").textContent = city.time;
     document.getElementById("routeFleet").textContent = city.fleet;
+    [cityNameEl, cityDescEl].forEach((el) => {
+      el.classList.remove("route-text-rise");
+      void el.offsetWidth;
+      el.classList.add("route-text-rise");
+    });
     const qBtn = document.getElementById("routeQuoteBtn");
     qBtn.textContent = `Get Quote: Pune → ${city.name}`;
     qBtn.onclick = () => {

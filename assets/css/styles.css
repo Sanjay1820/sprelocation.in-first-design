@@ -2139,15 +2139,104 @@ textarea.form-control {
   opacity: 1;
 }
 
-/* Reveal Animations */
+/* ==========================================================================
+   BOTTOM-TO-TOP TEXT REVEAL ANIMATIONS
+   ========================================================================== */
+@keyframes textRiseUp {
+  0% {
+    opacity: 0;
+    transform: translateY(56px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes textMaskRise {
+  0% {
+    opacity: 0;
+    transform: translateY(115%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Global scroll-triggered bottom-to-top reveal */
 .reveal {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+  transform: translateY(46px);
+  transition: opacity 0.78s cubic-bezier(0.16, 1, 0.3, 1), transform 0.78s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
 }
 .reveal.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Staggered bottom-to-top text glide inside revealed headings & content blocks */
+.reveal .eyebrow,
+.reveal .section-heading,
+.reveal .section-subtitle,
+.reveal .about-body {
+  opacity: 0;
+  transform: translateY(38px);
+  transition: opacity 0.72s cubic-bezier(0.16, 1, 0.3, 1), transform 0.72s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible .eyebrow {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.05s;
+}
+.reveal.visible .section-heading {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.16s;
+}
+.reveal.visible .section-subtitle,
+.reveal.visible .about-body:first-of-type {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.28s;
+}
+.reveal.visible .about-body:nth-of-type(2) {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.38s;
+}
+
+/* Inner-page hero banner bottom-to-top entrance */
+.page-hero .breadcrumbs,
+.page-hero .eyebrow,
+.page-hero .page-hero-title,
+.page-hero .page-hero-desc {
+  opacity: 0;
+  animation: textRiseUp 0.78s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.page-hero .breadcrumbs { animation-delay: 0.06s; }
+.page-hero .eyebrow { animation-delay: 0.15s; }
+.page-hero .page-hero-title { animation-delay: 0.26s; }
+.page-hero .page-hero-desc { animation-delay: 0.38s; }
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal .eyebrow,
+  .reveal .section-heading,
+  .reveal .section-subtitle,
+  .reveal .about-body,
+  .page-hero .breadcrumbs,
+  .page-hero .eyebrow,
+  .page-hero .page-hero-title,
+  .page-hero .page-hero-desc,
+  .hero-full-text > * {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
 }
 
 /* ==========================================================================
@@ -3444,17 +3533,37 @@ textarea.form-control {
   color: #ffffff;
 }
 
-/* Smooth per-slide text entrance */
+/* Crisp masked bottom-to-top per-slide text entrance */
 .hero-full-text > * {
   opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(58px);
 }
-.hero-full-slide.active .hero-full-text > *:nth-child(1) { opacity: 1; transform: translateY(0); transition-delay: 0.12s; }
-.hero-full-slide.active .hero-full-text > *:nth-child(2) { opacity: 1; transform: translateY(0); transition-delay: 0.22s; }
-.hero-full-slide.active .hero-full-text > *:nth-child(3) { opacity: 1; transform: translateY(0); transition-delay: 0.32s; }
-.hero-full-slide.active .hero-full-text > *:nth-child(4) { opacity: 1; transform: translateY(0); transition-delay: 0.42s; }
-.hero-full-slide.active .hero-full-text > *:nth-child(5) { opacity: 1; transform: translateY(0); transition-delay: 0.5s; }
+.hero-full-slide.active .hero-full-text > * {
+  animation: textRiseUp 0.82s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.hero-full-slide.active .hero-full-text > *:nth-child(1) { animation-delay: 0.08s; }
+.hero-full-slide.active .hero-full-text > *:nth-child(2) { animation-delay: 0.20s; }
+.hero-full-slide.active .hero-full-text > *:nth-child(3) { animation-delay: 0.34s; }
+.hero-full-slide.active .hero-full-text > *:nth-child(4) { animation-delay: 0.48s; }
+.hero-full-slide.active .hero-full-text > *:nth-child(5) { animation-delay: 0.60s; }
+
+/* Extra crisp masked slide-up specifically for the hero headline */
+.hero-title-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 6px;
+}
+.hero-full-slide.active .hero-title-mask > span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(115%);
+  animation: textMaskRise 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.16s forwards;
+}
+
+/* Route map active text bottom-to-top pop */
+.route-text-rise {
+  animation: textRiseUp 0.48s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
 
 .hero-full-pill {
   display: inline-flex;

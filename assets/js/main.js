@@ -652,13 +652,13 @@
           sub: s.shortDesc,
         };
         return `
-      <div class="hero-full-slide ${i === 0 ? "active" : ""}" data-slide-idx="${i}">
+      <div class="hero-full-slide" data-slide-idx="${i}">
         <img class="hero-full-slide-bg" src="${s.image}" alt="${s.title} - Shreeji Prime Relocation" />
         <div class="hero-full-scrim"></div>
         <div class="container hero-full-content-wrap">
           <div class="hero-full-text">
             <span class="hero-full-pill">${s.num} / 0${slides.length} &nbsp;•&nbsp; ${s.tag}</span>
-            <h1 class="hero-full-title">${copy.headline}</h1>
+            <h1 class="hero-full-title"><span class="hero-title-mask"><span>${copy.headline}</span></span></h1>
             <p class="hero-full-desc">${copy.sub}</p>
             <div class="hero-full-actions">
               <button class="btn btn-gold" type="button" data-open-quote="${s.title}">
@@ -695,9 +695,16 @@
 
     function goTo(index) {
       current = (index + slides.length) % slides.length;
-      track.querySelectorAll(".hero-full-slide").forEach((el, i) =>
-        el.classList.toggle("active", i === current)
-      );
+      track.querySelectorAll(".hero-full-slide").forEach((el, i) => {
+        if (i === current) {
+          // Force clean bottom-to-top CSS keyframe replay on every slide change
+          el.classList.remove("active");
+          void el.offsetWidth;
+          el.classList.add("active");
+        } else {
+          el.classList.remove("active");
+        }
+      });
       dotsWrap.querySelectorAll(".hero-dot").forEach((el, i) =>
         el.classList.toggle("active", i === current)
       );
@@ -750,6 +757,8 @@
       }
     }, { passive: true });
 
+    // Trigger Slide 1 immediately with bottom-to-top text entrance on load
+    requestAnimationFrame(() => goTo(0));
     startAuto();
   }
 
