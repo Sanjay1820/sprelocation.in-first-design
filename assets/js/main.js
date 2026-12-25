@@ -37,10 +37,10 @@
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>',
   };
 
-  // Stats Ribbon
+  // Stats Ribbon (skips overwrite on V2 homepage where .journey-metric layout is pre-rendered)
   function renderStats() {
     const el = document.getElementById("statsGrid");
-    if (!el) return;
+    if (!el || el.querySelector(".journey-metric")) return;
     el.innerHTML = data.stats
       .map(
         (s) => `
