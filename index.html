@@ -8,274 +8,182 @@
   <link rel="icon" type="image/png" href="assets/images/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
-  <link rel="stylesheet" href="assets/css/enterprise-v2.css" />
 </head>
 <body data-page="home">
 
   <div id="siteHeaderMount"></div>
 
-  <!-- 1. FULL-SCREEN AUTO-SLIDING HERO (Continuous Slide + Masked Bottom-to-Top Text) -->
-  <section class="hero-fullscreen" id="home">
-    <div class="hero-full-slider" id="heroServiceSlider" aria-label="Shreeji Prime Relocation Services Slider">
-      <div class="hero-slides-track" id="heroSlidesTrack"></div>
-
-      <button class="hero-full-arrow hero-full-prev" type="button" id="heroPrevBtn" aria-label="Previous slide">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><polyline points="15 18 9 12 15 6"/></svg>
-      </button>
-      <button class="hero-full-arrow hero-full-next" type="button" id="heroNextBtn" aria-label="Next slide">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><polyline points="9 18 15 12 9 6"/></svg>
-      </button>
-
-      <!-- Floating White Logo Crest -->
-      <div class="hero-full-logo-crest">
-        <img src="assets/images/logo-transparent.png" alt="Shreeji Prime Relocation Official Logo" />
-        <div class="hero-crest-meta">
-          <strong>Shreeji Prime</strong>
-          <span>Chikhali, Pune</span>
-        </div>
-      </div>
-
-      <div class="hero-full-dots" id="heroSliderDots"></div>
-      <div class="hero-slider-progress"><span id="heroProgressBar"></span></div>
+  <!-- 1. MODERN CORPORATE FULL-BLEED SLIDER WITH BOTTOM 6-SERVICE RAIL -->
+  <section class="hero-v3" id="home">
+    <div class="hero-v3-progress"><span id="heroV3Progress"></span></div>
+    <div class="hero-v3-track" id="heroV3Track"></div>
+    <div class="hero-v3-rail">
+      <div class="container hero-v3-rail-inner" id="heroV3Rail"></div>
     </div>
   </section>
 
-  <!-- 2. FLOATING QUICK-QUOTE DOCK (Interem + PMR Inspired — Above the Fold!) -->
-  <div class="hero-quote-dock-wrap">
+  <!-- 2. MINIMALIST INLINE QUOTE STRIP (Clean Corporate Underline Inputs) -->
+  <div class="quote-strip">
     <div class="container">
-      <div class="hero-quote-dock">
-        <div class="dock-header">
-          <span class="dock-label"><span class="dock-label-dot"></span>Instant Free Relocation Estimate</span>
-          <span class="dock-hotline">
-            Direct Pune Desk:
-            <a href="tel:+917219888115">7219888115</a> •
-            <a href="tel:+917219888116">7219888116</a> •
-            <a href="tel:+917219888117">7219888117</a>
-          </span>
+      <form class="quote-strip-form js-quote-form">
+        <div class="qs-field">
+          <label for="qsService">Relocation Service</label>
+          <select class="qs-input" id="qsService" name="service" data-service-select required>
+            <option value="">Choose a service</option>
+          </select>
         </div>
-        <form class="dock-form-row js-quote-form">
-          <div class="dock-field">
-            <label for="dService">Service</label>
-            <select class="dock-input" id="dService" name="service" data-service-select required>
-              <option value="">Choose Service</option>
-            </select>
-          </div>
-          <div class="dock-field">
-            <label for="dFrom">Moving From</label>
-            <input class="dock-input" id="dFrom" name="from" type="text" placeholder="e.g. Chikhali, Pune" />
-          </div>
-          <div class="dock-field">
-            <label for="dTo">Moving To</label>
-            <input class="dock-input" id="dTo" name="to" type="text" placeholder="Destination City" />
-          </div>
-          <div class="dock-field">
-            <label for="dPhone">Mobile No.</label>
-            <input class="dock-input" id="dPhone" name="phone" type="tel" placeholder="Your Number" required />
-            <input type="hidden" name="name" value="Quick Quote Visitor" />
-          </div>
-          <button class="btn btn-gold dock-submit-btn" type="submit">
-            Get Quote →
-          </button>
-        </form>
-      </div>
+        <div class="qs-field">
+          <label for="qsFrom">Moving From</label>
+          <input class="qs-input" id="qsFrom" name="from" type="text" placeholder="e.g. Chikhali, Pune" />
+        </div>
+        <div class="qs-field">
+          <label for="qsTo">Moving To</label>
+          <input class="qs-input" id="qsTo" name="to" type="text" placeholder="Destination city" />
+        </div>
+        <div class="qs-field">
+          <label for="qsPhone">Mobile Number</label>
+          <input class="qs-input" id="qsPhone" name="phone" type="tel" placeholder="+91 Mobile number" required />
+        </div>
+        <button class="btn btn-navy" type="submit">
+          Get Estimate
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </form>
     </div>
   </div>
 
-  <!-- 3. INFINITE MARQUEE TRUST STRIP -->
-  <div class="marquee-band" aria-label="Industries and regions we serve">
-    <div class="marquee-track">
-      <span class="marquee-item"><i></i>Chakan MIDC Industrial Shifting</span>
-      <span class="marquee-item"><i></i>Luxury Residential Packers &amp; Movers</span>
-      <span class="marquee-item"><i></i>Enclosed Hydraulic Car Carriers</span>
-      <span class="marquee-item"><i></i>24×7 CCTV Warehousing — Pune</span>
-      <span class="marquee-item"><i></i>All-Risk Transit Insurance</span>
-      <span class="marquee-item"><i></i>Shock-Proof Lab Equipment Moves</span>
-      <span class="marquee-item"><i></i>Pan-India GPS-Tracked Fleet</span>
-      <!-- Duplicate track for seamless endless scroll -->
-      <span class="marquee-item"><i></i>Chakan MIDC Industrial Shifting</span>
-      <span class="marquee-item"><i></i>Luxury Residential Packers &amp; Movers</span>
-      <span class="marquee-item"><i></i>Enclosed Hydraulic Car Carriers</span>
-      <span class="marquee-item"><i></i>24×7 CCTV Warehousing — Pune</span>
-      <span class="marquee-item"><i></i>All-Risk Transit Insurance</span>
-      <span class="marquee-item"><i></i>Shock-Proof Lab Equipment Moves</span>
-      <span class="marquee-item"><i></i>Pan-India GPS-Tracked Fleet</span>
-    </div>
-  </div>
-
-  <!-- 4. EXPANDING 3-SEGMENT PATHWAY PANELS (Writer Relocations Inspired!) -->
-  <section class="section section-white">
+  <!-- 3. EDITORIAL ABOUT & NUMBERS BAND (Writer Relocations Inspired) -->
+  <section class="section">
     <div class="container">
-      <div class="section-header-center reveal">
-        <span class="eyebrow eyebrow-center">Tailored Relocation Pathways</span>
-        <h2 class="section-heading">Wherever You're Moving, <span class="text-gold">We Move With You</span></h2>
-        <p class="section-subtitle">Hover or tap your category below to explore dedicated moving expertise designed specifically for your needs.</p>
-      </div>
-
-      <div class="pathway-grid" id="pathwayGrid">
-        <a href="service-packers-movers.html" class="pathway-panel active">
-          <img class="pathway-bg" src="assets/images/real/packers-and-movers.jpg" alt="Families and Homes Relocation" />
-          <div class="pathway-scrim"></div>
-          <div class="pathway-body">
-            <span class="pathway-num">01 • For Families &amp; Vehicles</span>
-            <h3>Homes &amp; Car Transport</h3>
-            <p>Door-to-door apartment, villa &amp; enclosed SUV shifting with multi-layer fragile packing and zero-stress unpacking.</p>
-            <span class="pathway-cta">Explore Home Moving →</span>
+      <div class="editorial-about">
+        <div class="about-photo-frame reveal">
+          <div class="about-photo-main img-reveal">
+            <img src="assets/images/real/about-warehouse.jpg" alt="Shreeji Prime Relocation modern facility" loading="lazy" />
           </div>
-        </a>
-
-        <a href="service-industrial.html" class="pathway-panel">
-          <img class="pathway-bg" src="assets/images/real/industrial-machinery.jpg" alt="Industries and Heavy Plants" />
-          <div class="pathway-scrim"></div>
-          <div class="pathway-body">
-            <span class="pathway-num">02 • For Factories &amp; MIDC</span>
-            <h3>Industrial &amp; Warehousing</h3>
-            <p>Engineering-grade crane rigging, heavy CNC plant shifting, wooden crating, and secure palletized storage bays.</p>
-            <span class="pathway-cta">Explore Industrial Solutions →</span>
+          <div class="about-logo-stamp">
+            <img src="assets/images/logo-mark.png" alt="Shreeji Prime Relocation" />
+            <div>
+              <strong>Shreeji Prime Relocation</strong>
+              <span>Sector 16, Chikhali, Pune</span>
+            </div>
           </div>
-        </a>
-
-        <a href="service-lab-equipment.html" class="pathway-panel">
-          <img class="pathway-bg" src="assets/images/real/lab-equipment.jpg" alt="Research Labs and Enterprises" />
-          <div class="pathway-scrim"></div>
-          <div class="pathway-body">
-            <span class="pathway-num">03 • For Pharma &amp; R&amp;D</span>
-            <h3>Lab Equipment &amp; Insurance</h3>
-            <p>Vibration-controlled air-ride relocation for sensitive analyzers, ESD wrapping, and comprehensive all-risk transit insurance.</p>
-            <span class="pathway-cta">Explore Lab Relocation →</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. EDITORIAL "OUR JOURNEY IN NUMBERS" (Curtain Image Reveal + Architectural Counters!) -->
-  <section class="section section-ivory">
-    <div class="container editorial-split">
-      <div class="editorial-media-stack reveal">
-        <div class="editorial-img-main curtain-reveal">
-          <img src="assets/images/real/about-warehouse.jpg" alt="Shreeji Prime Relocation modern logistics facility" loading="lazy" />
         </div>
-        <div class="editorial-float-card">
-          <img src="assets/images/logo-mark.png" alt="Shreeji Prime Emblem" />
-          <div>
-            <strong>Chikhali, Spine Road</strong>
-            <span>Pune - 411019 • Pan-India</span>
+
+        <div class="reveal">
+          <span class="kicker">Who We Are</span>
+          <h2 class="heading">Moving Businesses &amp; Homes With Precision.</h2>
+          <p class="lead">
+            From Chakan MIDC machinery lines and delicate pharma lab instruments to family apartments and enclosed car carriers — we deliver transparent, insured, damage-free relocation across India.
+          </p>
+          <div class="feature-rows" id="aboutHighlights"></div>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:28px;">
+            <a href="about.html" class="btn btn-navy">About Our Company</a>
+            <a href="contact.html" class="btn btn-outline">Contact Pune Desk</a>
           </div>
         </div>
       </div>
 
-      <div class="reveal">
-        <span class="eyebrow">Our Journey in Numbers</span>
-        <h2 class="section-heading">Trusted Reliability, <span class="text-gold">Proven Every Mile</span></h2>
-        <p class="about-body">
-          Headquartered at Sector 16, Spine Road, Chikhali, Pune, <strong>Shreeji Prime Relocation</strong> brings disciplined crew training, transparent pricing, and insured handling across residential, automotive, industrial, and scientific sectors.
-        </p>
+      <div class="stats-row" id="statsGrid"></div>
+    </div>
+  </section>
 
-        <div class="journey-metrics-grid" id="statsGrid">
-          <!-- Dynamically animated by main.js counters! -->
-          <div class="journey-metric">
-            <div class="stat-value" data-target="12" data-suffix="+">12<span>+</span></div>
-            <p>Years of Relocation Excellence</p>
-          </div>
-          <div class="journey-metric">
-            <div class="stat-value" data-target="4800" data-suffix="+">4,800<span>+</span></div>
-            <p>Successful Moves Completed</p>
-          </div>
-          <div class="journey-metric">
-            <div class="stat-value" data-target="6" data-suffix="">6</div>
-            <p>Specialized Service Divisions</p>
-          </div>
-          <div class="journey-metric">
-            <div class="stat-value" data-target="99.4" data-suffix="%">99.4<span>%</span></div>
-            <p>Damage-Free Delivery Rate</p>
-          </div>
+  <!-- 4. CLEAN ARCHITECTURAL 6-SERVICE SHOWCASE -->
+  <section class="section section-surface" id="services">
+    <div class="container">
+      <div class="section-head-split reveal">
+        <div>
+          <span class="kicker">Our Core Divisions</span>
+          <h2 class="heading">Six Specialized Relocation Services.</h2>
         </div>
-
-        <div style="display:flex; flex-wrap:wrap; gap:14px; margin-top:26px;">
-          <a href="about.html" class="btn btn-primary">Read Our Story →</a>
-          <a href="gallery.html" class="btn btn-outline">Photos &amp; Videos</a>
-        </div>
+        <div class="services-filter" id="serviceFilters"></div>
       </div>
+      <div class="services-grid" id="servicesGrid"></div>
     </div>
   </section>
 
-  <!-- 6. INTERACTIVE TABBED SERVICE SPOTLIGHT (Curtain Image Wipe + Bottom-to-Top Text!) -->
-  <section class="section section-white" id="services">
-    <div class="container">
-      <div class="section-header-center reveal">
-        <span class="eyebrow eyebrow-center">Interactive Service Explorer</span>
-        <h2 class="section-heading">Six Specialized <span class="text-gold">Prime Divisions</span></h2>
-        <p class="section-subtitle">Click any division on the left to inspect its real photograph, key deliverables, and dedicated service page.</p>
+  <!-- 5. DUAL SPLIT PATHWAY BANNER (Writer's B2C vs B2B Corporate Layout) -->
+  <section class="dual-split">
+    <a href="service-packers-movers.html" class="dual-panel">
+      <img src="assets/images/real/packers-and-movers.jpg" alt="Families and Vehicle Relocation" loading="lazy" />
+      <div class="dual-content">
+        <span class="kicker kicker-light">For Families &amp; Individuals</span>
+        <h3>Homes &amp; Enclosed Car Relocation</h3>
+        <p>Door-to-door packing, furniture re-assembly, and scratch-free vehicle transport across every Indian city.</p>
+        <span class="btn btn-gold btn-sm">Explore Home Moving →</span>
       </div>
-      <div id="serviceSpotlightMount"></div>
+    </a>
+    <a href="service-industrial.html" class="dual-panel">
+      <img src="assets/images/real/industrial-machinery.jpg" alt="Industrial and Laboratory Relocation" loading="lazy" />
+      <div class="dual-content">
+        <span class="kicker kicker-light">For Industries &amp; Labs</span>
+        <h3>Plant, Warehouse &amp; Lab Shifting</h3>
+        <p>Heavy crane rigging, CNC shifting, vibration-free lab transport, and 24×7 CCTV pallet warehousing.</p>
+        <span class="btn btn-outline-light btn-sm">Explore Corporate Moving →</span>
+      </div>
+    </a>
+  </section>
+
+  <!-- 6. CLEAN MOVE COST ESTIMATOR (PM Relocations Inspired) -->
+  <section class="section section-surface" id="calculator">
+    <div class="container">
+      <div class="section-head-center reveal">
+        <span class="kicker" style="justify-content:center;">Plan Your Move</span>
+        <h2 class="heading">Quick Relocation Cost Estimator.</h2>
+        <p class="lead">Select your move category, distance, and add-ons to view an instant indicative estimate.</p>
+      </div>
+      <div id="moveCalcMount"></div>
     </div>
   </section>
 
-  <!-- 7. INTERACTIVE MOVE ESTIMATOR CALCULATOR (PM Relocations Inspired!) -->
-  <section class="section section-ivory" id="calculator">
+  <!-- 7. INTERACTIVE PAN-INDIA ROUTE MAP (Interem Footprint Inspired) -->
+  <section class="section" id="routes">
     <div class="container">
-      <div class="section-header-center reveal">
-        <span class="eyebrow eyebrow-center">Smart Planning Tool</span>
-        <h2 class="section-heading">Instant Move <span class="text-gold">Cost Estimator</span></h2>
-        <p class="section-subtitle">Select your move size, approximate distance, and optional protection to see an indicative budget, vehicle type, and crew estimate.</p>
-      </div>
-      <div id="moveEstimatorMount"></div>
-    </div>
-  </section>
-
-  <!-- 8. INTERACTIVE INDIA RELOCATION ROUTE MAP -->
-  <section class="section section-white" id="routes">
-    <div class="container">
-      <div class="section-header-center reveal">
-        <span class="eyebrow eyebrow-center">Pan-India Network</span>
-        <h2 class="section-heading">Where Do You <span class="text-gold">Want to Move?</span></h2>
-        <p class="section-subtitle">Hover or click any city across India to inspect animated routes, estimated transit time from Chikhali, Pune, and request a direct quote.</p>
+      <div class="section-head-center reveal">
+        <span class="kicker" style="justify-content:center;">Pan-India Network</span>
+        <h2 class="heading">Where Do You Want to Move?</h2>
+        <p class="lead">Hover or click any city to preview live routes, transit estimates from Chikhali, Pune, and request a direct quote.</p>
       </div>
       <div id="indiaRouteMapMount"></div>
     </div>
   </section>
 
-  <!-- 9. ROYAL NAVY SPOTLIGHT (Why Choose Us) -->
-  <section class="section section-navy">
-    <div class="container why-layout">
-      <div class="why-brand-card reveal">
-        <img src="assets/images/logo-transparent.png" alt="Shreeji Prime Relocation Logo" />
-        <div class="why-brand-divider"></div>
-        <p>Trusted by industrial plants, research laboratories, and families across Pune &amp; India.</p>
-        <a href="contact.html" class="btn btn-gold" style="width:100%;">Request Free Quote</a>
+  <!-- 8. CLEAN 4-STEP PROCESS TIMELINE -->
+  <section class="section section-warm">
+    <div class="container">
+      <div class="section-head-split reveal">
+        <div>
+          <span class="kicker">How We Work</span>
+          <h2 class="heading">Simple, Disciplined 4-Step Process.</h2>
+        </div>
+        <a href="process.html" class="btn btn-outline">View Process &amp; FAQ</a>
       </div>
-
-      <div class="reveal">
-        <span class="eyebrow eyebrow-light">Why Choose Shreeji Prime</span>
-        <h2 class="section-heading section-heading-light">Built on Safety, <span class="text-gold">Driven by Reliability</span></h2>
-        <div class="why-pillars" id="whyPillars"></div>
-      </div>
+      <div class="process-grid" id="processGrid"></div>
     </div>
   </section>
 
-  <!-- 10. CLIENT TESTIMONIALS -->
-  <section class="section section-white">
+  <!-- 9. CLIENT STORIES -->
+  <section class="section">
     <div class="container">
-      <div class="section-header-center reveal">
-        <span class="eyebrow eyebrow-center">Client Stories</span>
-        <h2 class="section-heading">Words From Our <span class="text-gold">Happy Clients</span></h2>
+      <div class="section-head-center reveal">
+        <span class="kicker" style="justify-content:center;">Client Feedback</span>
+        <h2 class="heading">Trusted Across Pune &amp; India.</h2>
       </div>
       <div class="testimonials-grid" id="testimonialsGrid"></div>
     </div>
   </section>
 
-  <!-- 11. FINAL CTA STRIP -->
-  <section class="section section-ivory" style="padding: 64px 0;">
+  <!-- 10. CORPORATE CTA BAND -->
+  <section class="section section-surface" style="padding: 64px 0;">
     <div class="container">
-      <div class="cta-strip reveal">
+      <div class="cta-band reveal">
         <div>
-          <h3>Let's Plan Your Next Relocation Today</h3>
-          <p>Speak directly with our Chikhali, Pune team on 7219888115, 7219888116, or 7219888117.</p>
+          <h3>Ready to Plan Your Relocation?</h3>
+          <p>Reach our Spine Road, Chikhali dispatch desk on 7219888115, 7219888116, or 7219888117.</p>
         </div>
-        <div class="cta-strip-actions">
-          <button class="btn btn-gold" type="button" data-open-quote="">Book Free Survey</button>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <button class="btn btn-gold" type="button" data-open-quote="">Request Free Quote</button>
           <a href="contact.html" class="btn btn-outline-light">Contact Office</a>
         </div>
       </div>
@@ -288,6 +196,5 @@
   <script src="assets/js/layout.js"></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/route-map.js"></script>
-  <script src="assets/js/home-v2.js"></script>
 </body>
 </html>
