@@ -233,9 +233,9 @@
         <svg class="india-map-svg" viewBox="0 0 ${SVG_W} ${SVG_H}" aria-label="Interactive India Relocation Route Map from Pune">
           <defs>
             <linearGradient id="goldRouteGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#0d2b52" />
-              <stop offset="50%" stop-color="#c99732" />
-              <stop offset="100%" stop-color="#e2b955" />
+              <stop offset="0%" stop-color="#3730a3" />
+              <stop offset="50%" stop-color="#6366f1" />
+              <stop offset="100%" stop-color="#e11d48" />
             </linearGradient>
           </defs>
 
@@ -246,7 +246,7 @@
           <g id="routeArcsLayer">${arcsSvg}</g>
 
           <!-- Active Moving Marker along Selected Arc -->
-          <circle id="routeTruckPulse" r="6" fill="#0d2b52" stroke="#f3ce73" stroke-width="2.5" opacity="0">
+          <circle id="routeTruckPulse" r="6" fill="#3730a3" stroke="#fb7185" stroke-width="2.5" opacity="0">
             <animateMotion id="routeMotionAnim" dur="2.1s" repeatCount="indefinite" path="${CITIES[0]._path}" />
           </circle>
 
