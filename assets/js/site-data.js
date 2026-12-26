@@ -1,416 +1,417 @@
-/* ==========================================================================
-   SHREEJI PRIME RELOCATION — CENTRALIZED DYNAMIC CONTENT STORE
-   --------------------------------------------------------------------------
-   All images below are 100% REAL original photographs stored locally in
-   `assets/images/real/` (NO AI-generated imagery).
-   Phase 2 (Post-Approval): Connect directly to Supabase/Firebase/MySQL CMS
-   so the client can add, edit, or delete all text, photos & videos easily.
-   ========================================================================== */
-
+/* Shreeji Prime Relocation — company information and service content. */
 window.SITE_DATA = {
-  brand: {
-    name: "Shreeji Prime Relocation",
-    shortName: "SHREEJI PRIME",
-    subtitle: "Relocation",
-    tagline: "Your Move Deserves a Prime Touch.",
-    logoFull: "assets/images/logo-transparent.png",
-    logoMark: "assets/images/logo-mark.png",
-    whatsappNumber: "917219888115",
-    phones: ["7219888115", "7219888116", "7219888117"],
-    email: "info@sprelocation.in",
-    addressLine1: "134/24 Jija Mata Park, Raje Shivaji Nagar",
-    addressLine2: "Sector 16, Spine Road, Chikhali",
-    cityPin: "Pune - 411019, Maharashtra",
-    hours: "Mon – Sun: 7:00 AM – 10:00 PM (24×7 Transit Support)",
-    mapEmbedUrl:
-      "https://www.google.com/maps?q=Sector+16+Spine+Road+Chikhali+Pune+411019&output=embed",
-  },
-
-  hero: {
-    badge: "Pune's Trusted Relocation Experts • Pan-India Service",
-    image: "assets/images/real/hero-truck.jpg",
-    imageAlt: "Shreeji Prime Relocation enclosed highway container truck",
-  },
-
-  stats: [
-    { number: 12, suffix: "+", label: "Years of Excellence" },
-    { number: 4800, suffix: "+", label: "Successful Relocations" },
-    { number: 6, suffix: "", label: "Specialized Services" },
-    { number: 99.4, suffix: "%", label: "Damage-Free Delivery" },
-  ],
-
-  about: {
-    image: "assets/images/real/about-warehouse.jpg",
-    highlights: [
-      {
-        title: "ISO-Grade Packing",
-        text: "Bubble wrap, foam, stretch film & custom wooden crates.",
-      },
-      {
-        title: "GPS-Tracked Fleet",
-        text: "Closed container trucks with live route updates.",
-      },
-      {
-        title: "Dedicated Coordinator",
-        text: "Single point of contact from survey to final placement.",
-      },
-      {
-        title: "Transparent Pricing",
-        text: "Clear written estimates with zero hidden charges.",
-      },
+  "brand": {
+    "name": "Shreeji Prime Relocation",
+    "shortName": "SHREEJI PRIME",
+    "subtitle": "Relocation",
+    "tagline": "Your Move Deserves a Prime Touch.",
+    "logoFull": "assets/images/logo-transparent.png",
+    "logoMark": "assets/images/logo-mark.png",
+    "whatsappNumber": "917219888115",
+    "phones": [
+      "7219888115",
+      "7219888116",
+      "7219888117"
     ],
+    "email": "info@sprelocation.in",
+    "addressLine1": "134/24 Jija Mata Park, Raje Shivaji Nagar",
+    "addressLine2": "Sector 16, Spine Road, Chikhali",
+    "cityPin": "Pune - 411019, Maharashtra",
+    "hours": "Mon – Sun: 7:00 AM – 10:00 PM (24×7 Transit Support)",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Sector+16+Spine+Road+Chikhali+Pune+411019&output=embed"
   },
-
-  serviceCategories: [
-    { id: "all", label: "All Services" },
-    { id: "industrial", label: "Industrial & Lab" },
-    { id: "home", label: "Home & Auto" },
-    { id: "storage", label: "Storage & Protection" },
+  "hero": {
+    "badge": "Pune's Trusted Relocation Experts • Pan-India Service",
+    "image": "assets/images/real/banner-packing-hd.webp",
+    "imageAlt": "Packed furniture in a relocation truck — enhanced illustration"
+  },
+  "about": {
+    "image": "assets/images/real/about-warehouse.jpg",
+    "highlights": [
+      {
+        "title": "Plan before packing",
+        "text": "Review inventory, access and timing before choosing the moving arrangement."
+      },
+      {
+        "title": "Choose the right handling",
+        "text": "Discuss materials and equipment requirements based on each item type."
+      },
+      {
+        "title": "Coordinate each location",
+        "text": "Keep pickup and delivery details aligned with your move schedule."
+      },
+      {
+        "title": "Discuss the full scope",
+        "text": "Clarify packing, transport, storage and protection requirements in advance."
+      }
+    ]
+  },
+  "serviceCategories": [
+    {
+      "id": "all",
+      "label": "All Services"
+    },
+    {
+      "id": "industrial",
+      "label": "Industrial & Lab"
+    },
+    {
+      "id": "home",
+      "label": "Home & Auto"
+    },
+    {
+      "id": "storage",
+      "label": "Storage & Protection"
+    }
   ],
-
-  services: [
+  "services": [
     {
-      id: "industrial-shifting",
-      pageUrl: "service-industrial.html",
-      num: "01",
-      category: "industrial",
-      tag: "Industrial",
-      title: "Industrial Shifting",
-      image: "assets/images/real/industrial-machinery.jpg",
-      gallery: [
-        "assets/images/real/industrial-machinery.jpg",
-        "assets/images/real/industrial-plant.jpg",
+      "id": "packers-and-movers",
+      "pageUrl": "service-packers-movers.html",
+      "num": "02",
+      "category": "home",
+      "tag": "Residential & Office",
+      "title": "Packers and Movers",
+      "image": "assets/images/real/packers-moving-service.webp",
+      "gallery": [
+        "assets/images/real/packers-moving-service.webp",
+        "assets/images/real/packers-fragile.jpg"
       ],
-      shortDesc:
-        "Safe engineering-grade dismantling, rigging, crating, and heavy transport for factories, CNC machines, and plant machinery.",
-      highlights: [
-        "Heavy-duty cranes & hydraulic rollers",
-        "Custom export-grade wooden crating",
+      "shortDesc": "A new address should feel like a fresh start, not a complicated project. We help you organise household and office belongings for a well-coordinated move, from the first packing carton to placement at the new address.",
+      "highlights": [
+        "Household and office moving",
+        "Protective packing for fragile items",
+        "Loading, transport and unpacking support"
       ],
-      fullDesc:
-        "Designed specifically for Pune's MIDC corridors (Chakan, Pimpri-Chinchwad, Bhosari, Talegaon) and Pan-India plant transfers. Our rigging engineers plan every lift, anchor load, and floor-protection track to minimize factory downtime.",
-      checklist: [
-        "Pre-move engineering & route survey",
-        "Skilled dismantling & re-installation",
-        "Hydraulic jacks, skates & mobile cranes",
-        "Heavy-duty lashing & waterproof tarping",
-        "Custom ISPM-15 wooden pallet & box crating",
-        "Dedicated safety supervisor on site",
-      ],
+      "fullDesc": "Every household and office has different requirements. Before moving, we review your inventory, access conditions, destination and preferred schedule. Furniture, appliances, documents and delicate possessions can then be packed according to their handling needs. A planned loading sequence and room-wise identification help make unloading more organised at the destination.",
+      "checklist": [
+        "Inventory assessment and moving schedule",
+        "Packing of furniture, appliances and personal goods",
+        "Fragile-item cushioning and labelling",
+        "Coordinated loading and transportation",
+        "Unloading and placement assistance",
+        "Local and long-distance relocation enquiries"
+      ]
     },
     {
-      id: "packers-and-movers",
-      pageUrl: "service-packers-movers.html",
-      num: "02",
-      category: "home",
-      tag: "Residential & Office",
-      title: "Packers and Movers",
-      image: "assets/images/real/packers-and-movers.jpg",
-      gallery: [
-        "assets/images/real/packers-and-movers.jpg",
-        "assets/images/real/packers-fragile.jpg",
+      "id": "industrial-shifting",
+      "pageUrl": "service-industrial.html",
+      "num": "01",
+      "category": "industrial",
+      "tag": "Industrial",
+      "title": "Industrial Shifting",
+      "image": "assets/images/real/industrial-shifting-service.webp",
+      "gallery": [
+        "assets/images/real/industrial-shifting-service.webp",
+        "assets/images/real/industrial-plant.jpg"
       ],
-      shortDesc:
-        "Complete door-to-door home and corporate relocation with multi-layer protective packing, careful loading, and neat unpacking.",
-      highlights: [
-        "Multi-layer fragile item protection",
-        "Furniture dismantling & re-assembly",
+      "shortDesc": "Factory relocation calls for practical planning around machinery, site access and operating schedules. We coordinate the preparation, packing and movement of industrial assets with attention to their size, weight and handling requirements.",
+      "highlights": [
+        "Machinery and production equipment",
+        "Site-specific handling and packing",
+        "Planned dispatch and destination coordination"
       ],
-      fullDesc:
-        "Enjoy a calm, organized shifting experience for apartments, villas, and commercial offices. Our polite uniformed crew packs room-by-room with labeled corrugated cartons, quilted furniture blankets, and fragile glass cushioning.",
-      checklist: [
-        "3-layer bubble, corrugated & stretch wrapping",
-        "Crystal, artwork & kitchenware cushioning",
-        "Bed, sofa, modular wardrobe re-assembly",
-        "TV, AC & appliance safe unmounting support",
-        "Room-wise label inventory sheet",
-        "Post-delivery unpacking & debris clearance",
-      ],
+      "fullDesc": "Industrial relocation starts with understanding the equipment rather than simply arranging a truck. Dimensions, lifting points, site access, route restrictions and installation plans can all influence how machinery is moved. We work with your site team to coordinate packing, loading, transportation and placement, with specialist lifting or engineering arrangements discussed during the survey.",
+      "checklist": [
+        "Machine dimensions and site-access review",
+        "Coordination with plant maintenance teams",
+        "Protective wrapping and crating requirements",
+        "Loading plan for heavy and awkward equipment",
+        "Transport and destination scheduling",
+        "Specialist lifting requirements assessed in advance"
+      ]
     },
     {
-      id: "car-carrier",
-      pageUrl: "service-car-carrier.html",
-      num: "03",
-      category: "home",
-      tag: "Vehicle Transport",
-      title: "Car Carrier",
-      image: "assets/images/real/car-carrier.jpg",
-      gallery: [
+      "id": "car-carrier",
+      "pageUrl": "service-car-carrier.html",
+      "num": "03",
+      "category": "home",
+      "tag": "Vehicle Transport",
+      "title": "Car Carrier",
+      "image": "assets/images/real/car-carrier.jpg",
+      "gallery": [
         "assets/images/real/car-carrier.jpg",
-        "assets/images/real/car-fleet.jpg",
+        "assets/images/real/car-fleet.jpg"
       ],
-      shortDesc:
-        "Dedicated multi-car & enclosed hydraulic carrier transport moving sedans, luxury SUVs, and two-wheelers scratch-free across India.",
-      highlights: [
-        "Zero-drive-away door-to-door delivery",
-        "Wheel-chock soft lashing protection",
+      "shortDesc": "When you are relocating to another city, vehicle transport can save you a long drive. Share your vehicle type and pickup and delivery locations so we can help arrange a suitable carrier movement.",
+      "highlights": [
+        "Vehicle pickup arrangements",
+        "Carrier transport coordination",
+        "Delivery planning at the destination"
       ],
-      fullDesc:
-        "Your vehicle deserves better than being driven long distances or exposed to highway risk. We use specialized hydraulic-ramp car carriers with wheel locks, soft lashing straps, and full pre/post inspection reports.",
-      checklist: [
-        "Specialized enclosed & multi-deck car carriers",
-        "Hydraulic zero-scrape loading ramps",
-        "4-point soft wheel-chock tie-down system",
-        "Detailed photo condition report at pickup",
-        "Live GPS location sharing during transit",
-        "Optional dedicated single-car VIP carrier",
-      ],
+      "fullDesc": "A vehicle move is planned around the car model, pickup location, destination and available transport arrangement. Before dispatch, discuss the vehicle condition, key handover, removable belongings and delivery access with the team. We coordinate carrier availability and the planned schedule so you know what to prepare for before handing over your vehicle.",
+      "checklist": [
+        "Vehicle model and pickup details",
+        "Pre-move condition check arrangements",
+        "Carrier suitability and route coordination",
+        "Pickup and handover documentation",
+        "Transit protection options",
+        "Delivery and collection coordination"
+      ]
     },
     {
-      id: "warehouse",
-      pageUrl: "service-warehouse.html",
-      num: "04",
-      category: "storage",
-      tag: "Storage",
-      title: "Warehouse",
-      image: "assets/images/real/warehouse-hd.jpg",
-      gallery: [
-        "assets/images/real/warehouse-hd.jpg",
-        "assets/images/real/about-warehouse.jpg",
+      "id": "warehouse",
+      "pageUrl": "service-warehouse.html",
+      "num": "04",
+      "category": "storage",
+      "tag": "Storage",
+      "title": "Warehouse",
+      "image": "assets/images/real/warehouse-service.webp",
+      "gallery": [
+        "assets/images/real/warehouse-service.webp",
+        "assets/images/real/about-warehouse.jpg"
       ],
-      shortDesc:
-        "Clean, spacious, CCTV-monitored warehousing for household goods, commercial stock, machinery, and seasonal inventory.",
-      highlights: [
-        "24×7 CCTV, fire-safe & pest-controlled",
-        "Flexible short-term & long-term plans",
+      "shortDesc": "When the new premises are not ready or inventory needs a temporary home, storage can make the transition easier. Explore warehousing options for household belongings, business stock and equipment.",
+      "highlights": [
+        "Household belongings and inventory",
+        "Short- and longer-term storage enquiries",
+        "Planned pickup and return delivery"
       ],
-      fullDesc:
-        "Whether renovating your home, awaiting international transfer, or managing B2B inventory buffers in Pune, our spotless palletized warehouse safeguards your belongings in dry, well-ventilated, fully insured bays.",
-      checklist: [
-        "24×7 CCTV surveillance & gated security",
-        "Moisture-free elevated wooden pallet racking",
-        "Regular pest-control & fire safety systems",
-        "Flexible weekly, monthly & annual storage",
-        "Digital inventory log with quick retrieval",
-        "Integrated pickup & re-delivery on demand",
-      ],
+      "fullDesc": "Storage needs depend on volume, item type and the length of time goods will remain in the facility. We help you discuss suitable packing, identification and storage requirements before intake. An organised inventory and retrieval plan can help simplify the eventual delivery of goods to your home, workplace or project site.",
+      "checklist": [
+        "Storage volume and duration assessment",
+        "Packing and labelling before storage",
+        "Household and business goods enquiries",
+        "Inventory identification requirements",
+        "Pickup and retrieval scheduling",
+        "Storage conditions discussed before booking"
+      ]
     },
     {
-      id: "insurance",
-      pageUrl: "service-insurance.html",
-      num: "05",
-      category: "storage",
-      tag: "Protection",
-      title: "Insurance",
-      image: "assets/images/real/insurance-signing.jpg",
-      gallery: [
-        "assets/images/real/insurance-signing.jpg",
-        "assets/images/real/hero-truck.jpg",
-      ],
-      shortDesc:
-        "Comprehensive transit insurance coverage giving you complete financial peace of mind against unforeseen road or weather risks.",
-      highlights: [
-        "All-risk door-to-door cargo coverage",
-        "Fast, transparent documentation & claims",
-      ],
-      fullDesc:
-        "Unforeseen highway incidents should never put your valuable assets at risk. We arrange hassle-free all-risk transit insurance covering household goods, vehicles, industrial machinery, and delicate laboratory instruments.",
-      checklist: [
-        "All-risk comprehensive transit protection",
-        "Covers fire, accident, theft & natural risks",
-        "Instant policy issuance before dispatch",
-        "Honest valuation guidance & documentation",
-        "Dedicated claim-assistance desk",
-        "Zero-stress peace of mind on long routes",
-      ],
-    },
-    {
-      id: "lab-equipment-service",
-      pageUrl: "service-lab-equipment.html",
-      num: "06",
-      category: "industrial",
-      tag: "Precision Care",
-      title: "Lab Equipment Service",
-      image: "assets/images/real/lab-equipment.jpg",
-      gallery: [
+      "id": "lab-equipment-service",
+      "pageUrl": "service-lab-equipment.html",
+      "num": "06",
+      "category": "industrial",
+      "tag": "Precision Care",
+      "title": "Lab Equipment Service",
+      "image": "assets/images/real/lab-equipment.jpg",
+      "gallery": [
         "assets/images/real/lab-equipment.jpg",
-        "assets/images/real/lab-microscope.jpg",
+        "assets/images/real/lab-microscope.jpg"
       ],
-      shortDesc:
-        "Specialized shock-proof, vibration-controlled relocation for sensitive scientific, pharma, hospital, and calibration instruments.",
-      highlights: [
-        "Custom foam-lined cases & air-ride transit",
-        "Anti-static & tilt-indicator monitoring",
+      "shortDesc": "Laboratory instruments need an approach shaped by their sensitivity, setup and transport conditions. We coordinate relocation planning with your technical team for scientific, testing and diagnostic equipment.",
+      "highlights": [
+        "Sensitive instrument handling requirements",
+        "Equipment-specific packing plans",
+        "Coordination with laboratory personnel"
       ],
-      fullDesc:
-        "Precision lab analyzers, microscopes, centrifuges, pharma testing rigs, and R&D instruments require specialist handling. Our trained crew uses custom shock-absorbing cases, anti-static wraps, and smooth air-suspension vehicles.",
-      checklist: [
-        "Custom high-density foam flight cases",
-        "Anti-static ESD & vacuum barrier packing",
-        "Air-ride low-vibration transport vehicles",
-        "ShockWatch & TiltWatch safety indicators",
-        "Strict corridor & clean-room handling protocol",
-        "Coordinated timing with OEM calibration teams",
+      "fullDesc": "Moving a laboratory begins with reviewing instrument specifications and manufacturer guidance. We work with your technical representatives to identify equipment requiring special packing, orientation, cushioning or preparation before transport. Decommissioning, reinstallation and calibration requirements should be agreed with appropriately qualified technical personnel.",
+      "checklist": [
+        "Instrument inventory and manufacturer guidance",
+        "Coordination with laboratory personnel",
+        "Review of vibration and handling sensitivity",
+        "Equipment-specific packaging requirements",
+        "Loading and route planning",
+        "Receiving-site and technical setup coordination"
+      ]
+    },
+    {
+      "id": "insurance",
+      "pageUrl": "service-insurance.html",
+      "num": "05",
+      "category": "storage",
+      "tag": "Protection",
+      "title": "Insurance",
+      "image": "assets/images/real/insurance-signing.jpg",
+      "gallery": [
+        "assets/images/real/insurance-signing.jpg",
+        "assets/images/real/hero-truck.jpg"
       ],
+      "shortDesc": "Packing and careful handling are important, but transit protection is worth discussing as part of the plan. We can help you explore applicable insurance arrangements and understand the information required before dispatch.",
+      "highlights": [
+        "Transit insurance enquiries",
+        "Inventory and declared-value guidance",
+        "Coverage and documentation discussion"
+      ],
+      "fullDesc": "Insurance requirements vary with the goods, route, declared value and policy terms. Before booking, discuss the available transit protection options, exclusions, documentation, valuation and claim procedures with the relevant insurance provider. Coverage is subject to the insurer’s actual policy terms, so confirm the details before your goods are dispatched.",
+      "checklist": [
+        "Identify items and declared values",
+        "Discuss available transit cover options",
+        "Confirm insurer terms and exclusions",
+        "Review required documentation",
+        "Keep relevant inventory and condition records",
+        "Understand the claim notification process"
+      ]
     },
+    {
+      "id": "logistics-services",
+      "pageUrl": "service-logistics.html",
+      "num": "07",
+      "category": "industrial",
+      "tag": "Commercial transport",
+      "title": "Logistics Services",
+      "image": "assets/images/real/logistics-branded-truck.webp",
+      "gallery": [
+        "assets/images/real/logistics-branded-truck.webp",
+        "assets/images/real/warehouse-forklift.jpg"
+      ],
+      "shortDesc": "From commercial consignments to industrial goods, Shreeji Prime Relocation helps plan the movement of your shipment with attention to cargo requirements, pickup schedules and delivery coordination.",
+      "highlights": [
+        "Commercial goods transportation",
+        "Pickup and delivery coordination",
+        "Shipment planning and cargo handling"
+      ],
+      "fullDesc": "A well-organised logistics plan begins with the details of the shipment. We discuss cargo dimensions, packing requirements, pickup and delivery locations, loading arrangements and preferred schedules before coordinating transportation. Whether you are transferring stock, business goods or industrial equipment, we work with you to define the movement requirements and arrange the agreed service around your operational needs.",
+      "checklist": [
+        "Shipment size, weight and handling requirements",
+        "Pickup and destination access review",
+        "Suitable packing and loading arrangements",
+        "Transport planning for commercial goods",
+        "Dispatch and delivery schedule coordination",
+        "Documentation and handover requirements"
+      ]
+    }
   ],
-
-  mediaGallery: [
+  "mediaGallery": [
     {
-      id: "vid-1",
-      type: "video",
-      featured: true,
-      title: "Inside a Shreeji Prime Relocation",
-      subtitle: "Fleet walkthrough & shifting highlight video (CMS Video Slot Ready)",
-      thumbnail: "assets/images/real/hero-truck.jpg",
-      videoUrl: "",
-      duration: "01:45",
+      "id": "vid-1",
+      "type": "video",
+      "featured": true,
+      "title": "Inside a Shreeji Prime Relocation",
+      "subtitle": "Fleet walkthrough & shifting highlight video (CMS Video Slot Ready)",
+      "thumbnail": "assets/images/real/hero-truck.jpg",
+      "videoUrl": "",
+      "duration": "01:45"
     },
     {
-      id: "img-1",
-      type: "photo",
-      title: "Heavy Machinery Workshop",
-      subtitle: "Industrial Shifting • Chakan MIDC, Pune",
-      thumbnail: "assets/images/real/industrial-machinery.jpg",
+      "id": "img-1",
+      "type": "photo",
+      "title": "Heavy Machinery Shifting",
+      "subtitle": "Industrial shifting",
+      "thumbnail": "assets/images/real/industrial-shifting-service.webp"
     },
     {
-      id: "img-2",
-      type: "photo",
-      title: "Scientific Lab Analyzers",
-      subtitle: "Lab Equipment Service • Pimpri-Chinchwad",
-      thumbnail: "assets/images/real/lab-equipment.jpg",
+      "id": "img-2",
+      "type": "photo",
+      "title": "Scientific Lab Analyzers",
+      "subtitle": "Lab Equipment Service • Pimpri-Chinchwad",
+      "thumbnail": "assets/images/real/lab-equipment.jpg"
     },
     {
-      id: "img-3",
-      type: "photo",
-      title: "Highway Car Carrier Fleet",
-      subtitle: "Car Carrier • Pune to Mumbai / Delhi",
-      thumbnail: "assets/images/real/car-carrier.jpg",
+      "id": "img-3",
+      "type": "photo",
+      "title": "Highway Car Carrier Fleet",
+      "subtitle": "Car Carrier • Pune to Mumbai / Delhi",
+      "thumbnail": "assets/images/real/car-carrier.jpg"
     },
     {
-      id: "img-4",
-      type: "photo",
-      title: "Fragile Glassware Packing",
-      subtitle: "Packers & Movers • Wakad, Pune",
-      thumbnail: "assets/images/real/packers-fragile.jpg",
+      "id": "img-4",
+      "type": "photo",
+      "title": "Fragile Glassware Packing",
+      "subtitle": "Packers & Movers • Wakad, Pune",
+      "thumbnail": "assets/images/real/packers-fragile.jpg"
     },
     {
-      id: "img-5",
-      type: "photo",
-      title: "Palletized Warehouse Storage",
-      subtitle: "Warehouse • Spine Road, Chikhali",
-      thumbnail: "assets/images/real/warehouse-hd.jpg",
+      "id": "img-5",
+      "type": "photo",
+      "title": "Warehouse Storage & Racking",
+      "subtitle": "Warehouse storage",
+      "thumbnail": "assets/images/real/warehouse-service.webp"
     },
     {
-      id: "img-6",
-      type: "photo",
-      title: "Precision Microscopes Care",
-      subtitle: "Lab Equipment Service • Research Wing",
-      thumbnail: "assets/images/real/lab-microscope.jpg",
+      "id": "img-6",
+      "type": "photo",
+      "title": "Precision Microscopes Care",
+      "subtitle": "Lab Equipment Service • Research Wing",
+      "thumbnail": "assets/images/real/lab-microscope.jpg"
     },
     {
-      id: "img-7",
-      type: "photo",
-      title: "Industrial Plant Complex",
-      subtitle: "Industrial Shifting • Pan-India Transfers",
-      thumbnail: "assets/images/real/industrial-plant.jpg",
+      "id": "img-7",
+      "type": "photo",
+      "title": "Industrial Plant Complex",
+      "subtitle": "Industrial Shifting • Pan-India Transfers",
+      "thumbnail": "assets/images/real/industrial-plant.jpg"
     },
     {
-      id: "img-8",
-      type: "photo",
-      title: "Door-to-Door Moving Boxes",
-      subtitle: "Packers & Movers • Residential Move",
-      thumbnail: "assets/images/real/packers-and-movers.jpg",
+      "id": "img-8",
+      "type": "photo",
+      "title": "Packed Household Goods",
+      "subtitle": "Residential relocation",
+      "thumbnail": "assets/images/real/packers-moving-service.webp"
     },
     {
-      id: "img-9",
-      type: "photo",
-      title: "Modern Storage Hub",
-      subtitle: "Warehouse • High-Bay Racking",
-      thumbnail: "assets/images/real/about-warehouse.jpg",
+      "id": "img-9",
+      "type": "photo",
+      "title": "Modern Storage Hub",
+      "subtitle": "Warehouse • High-Bay Racking",
+      "thumbnail": "assets/images/real/about-warehouse.jpg"
     },
+    {
+      "id": "img-10",
+      "type": "photo",
+      "title": "Logistics Vehicle Branding Illustration",
+      "subtitle": "Illustrative vehicle branding",
+      "thumbnail": "assets/images/real/logistics-branded-truck.webp"
+    }
   ],
-
-  processSteps: [
+  "processSteps": [
     {
-      num: "01",
-      title: "Free Survey & Quote",
-      desc: "Call or share your shifting list for a quick site/video survey and receive a clear, itemized estimate.",
+      "num": "01",
+      "title": "Tell us what needs to move",
+      "desc": "Share your inventory, pickup and destination details, access conditions and preferred date."
     },
     {
-      num: "02",
-      title: "Prime Multi-Layer Packing",
-      desc: "Our trained crew arrives on schedule with high-grade wraps, cartons, and custom crating for total protection.",
+      "num": "02",
+      "title": "Agree on the moving plan",
+      "desc": "Review the scope, suitable packing, transport requirements, schedule and service scope before confirming."
     },
     {
-      num: "03",
-      title: "Safe GPS-Tracked Transit",
-      desc: "Secure loading into enclosed or air-ride vehicles with live route tracking and optional transit insurance.",
+      "num": "03",
+      "title": "Prepare and transport",
+      "desc": "Coordinate packing, loading and dispatch according to the agreed service arrangements."
     },
     {
-      num: "04",
-      title: "On-Time Setup & Sign-Off",
-      desc: "Punctual delivery, careful unloading, furniture re-assembly, and final satisfaction inspection.",
-    },
+      "num": "04",
+      "title": "Settle in at the destination",
+      "desc": "Arrange unloading, placement or storage and discuss any remaining requirements with the team."
+    }
   ],
-
-  whyPillars: [
+  "whyPillars": [
     {
-      icon: "shield",
-      title: "Zero Hidden Charges",
-      desc: "Everything — packing, labor, transport, toll, and insurance — is clearly documented upfront.",
+      "icon": "shield",
+      "title": "Zero Hidden Charges",
+      "desc": "Everything — packing, labor, transport, toll, and insurance — is clearly documented upfront."
     },
     {
-      icon: "lab",
-      title: "Shock-Proof Lab Crating",
-      desc: "Anti-static wraps, foam flight cases, and tilt sensors safeguard ultra-sensitive equipment.",
+      "icon": "lab",
+      "title": "Shock-Proof Lab Crating",
+      "desc": "Anti-static wraps, foam flight cases, and tilt sensors safeguard ultra-sensitive equipment."
     },
     {
-      icon: "clock",
-      title: "Dedicated Move Manager",
-      desc: "One responsive supervisor coordinates packing, dispatch, live updates, and doorstep delivery.",
+      "icon": "clock",
+      "title": "Dedicated Move Manager",
+      "desc": "One responsive supervisor coordinates packing, dispatch, live updates, and doorstep delivery."
     },
     {
-      icon: "truck",
-      title: "All-India Enclosed Fleet",
-      desc: "Weather-sealed container trucks and hydraulic car carriers serving every major Indian city.",
-    },
+      "icon": "truck",
+      "title": "All-India Enclosed Fleet",
+      "desc": "Weather-sealed container trucks and hydraulic car carriers serving every major Indian city."
+    }
   ],
-
-  testimonials: [
+  "faqs": [
     {
-      initials: "RS",
-      name: "Rajesh Kulkarni",
-      role: "Plant Head • Chakan MIDC, Pune",
-      quote:
-        "Shreeji Prime shifted three heavy CNC machines and our entire tool room over a single weekend without a scratch or delay. Exceptional rigging discipline and clear pricing.",
+      "q": "What details should I share for my move?",
+      "a": "Tell us the type of goods, pickup and delivery locations, preferred date, approximate volume and any stairs, lifts or special handling requirements."
     },
     {
-      initials: "ND",
-      name: "Dr. Neha Deshmukh",
-      role: "Lab Director • Pimpri-Chinchwad",
-      quote:
-        "Moving delicate analytical lab equipment always makes us nervous. Their foam-lined cases, anti-static wrap, and smooth handling ensured every instrument arrived calibration-ready.",
+      "q": "Can I move from Pune to another city?",
+      "a": "Our team handles enquiries for moves within Pune and across India. Share the exact locations and timing so the transportation arrangement can be planned."
     },
     {
-      initials: "AP",
-      name: "Amit Patel",
-      role: "Homeowner • Wakad, Pune → Ahmedabad",
-      quote:
-        "From spotless packing of our glassware to safe carrier delivery of our SUV, every promise was kept. Truly lived up to their tagline — a prime touch indeed!",
-    },
-  ],
-
-  faqs: [
-    {
-      q: "Do you handle both local Pune moves and Pan-India relocations?",
-      a: "Yes! From our hub on Spine Road, Chikhali, we handle local shifting across Pune, PCMC, Wakad, Baner, Hinjewadi, and Chakan MIDC, as well as safe door-to-door relocations to every major city in India.",
+      "q": "Can I arrange temporary storage during my move?",
+      "a": "Yes, warehousing options can be discussed along with pickup, storage duration, volume and the eventual delivery location."
     },
     {
-      q: "How do you protect delicate laboratory equipment during transit?",
-      a: "We use custom shock-absorbing foam-lined cases, anti-static ESD barriers, air-ride low-vibration vehicles, and tilt/shock monitoring indicators — coordinated carefully with your technical team.",
+      "q": "How are machinery and laboratory instruments handled?",
+      "a": "Their size, sensitivity, manufacturer guidance and site conditions are reviewed in advance. Specialist preparation or handling needs should be coordinated with your technical team."
     },
     {
-      q: "Is my car loaded on a carrier or driven?",
-      a: "Your vehicle is never driven on highways. We transport cars safely on specialized hydraulic-ramp carriers secured with soft wheel locks and accompanied by a photo condition report.",
+      "q": "How is transit insurance arranged?",
+      "a": "Ask about available options before dispatch. Coverage, exclusions and claims are governed by the applicable insurance policy, not simply by the moving quotation."
     },
     {
-      q: "Can I store my household or business goods for a few weeks or months?",
-      a: "Absolutely. Our clean, dry, pest-controlled, 24×7 CCTV-monitored warehouse near Chikhali offers flexible weekly, monthly, and annual storage plans with easy pickup and re-delivery.",
-    },
-    {
-      q: "How do I get a free relocation quote?",
-      a: "Visit our Contact page, fill out the estimate form, send us a message on WhatsApp, or call directly on 7219888115, 7219888116, or 7219888117 for a quick transparent quote.",
-    },
-  ],
+      "q": "How do I contact the moving team?",
+      "a": "Call any of the listed Pune contact numbers, email info@sprelocation.in, or use the enquiry form to send your move details via WhatsApp."
+    }
+  ]
 };

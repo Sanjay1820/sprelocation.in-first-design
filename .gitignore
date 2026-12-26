@@ -8,3 +8,7 @@ desktop.ini
 # Logs & temporary files
 *.log
 _preview_*.png
+
+# Archives
+*.zip
+

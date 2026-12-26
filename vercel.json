@@ -2,6 +2,7 @@
   "version": 2,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": false },
     { "source": "/about", "destination": "/", "permanent": false },
     { "source": "/about.html", "destination": "/", "permanent": false },
     { "source": "/services", "destination": "/", "permanent": false },
@@ -13,7 +14,8 @@
     { "source": "/process", "destination": "/", "permanent": false },
     { "source": "/process.html", "destination": "/", "permanent": false },
     { "source": "/contact", "destination": "/", "permanent": false },
-    { "source": "/contact.html", "destination": "/", "permanent": false }
+    { "source": "/contact.html", "destination": "/", "permanent": false },
+    { "source": "/README.txt", "destination": "/", "permanent": false }
   ],
   "rewrites": [
     { "source": "/((?!assets/).*)", "destination": "/index.html" }
